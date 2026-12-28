@@ -6,6 +6,8 @@ Deterministic and stdlib-only; output dir comes from MAKEFUN_OUTPUT_DIR.
 
 import os
 
+# The joke: the date label was never a safety system -- day nine still
+# gets eaten, just with a whisper of reassurance into the fridge light.
 ENTRY = (
     "You label leftovers with the date like that helps, then on day nine "
     "you eat them anyway, whispering 'still good' straight into my light."

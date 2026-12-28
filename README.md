@@ -22,6 +22,13 @@ of 1–280 characters before writing, and needs no network or dependencies.
 
 > You label leftovers with the date like that helps, then on day nine you eat them anyway, whispering 'still good' straight into my light.
 
+## Why this complaint
+
+Everyone labels leftovers as if the date were a promise, then quietly
+breaks it a week later. The fridge has watched the whole ritual -- the
+careful dating, the day-nine surrender, the whispered "still good" --
+and this one line is its entire review.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
